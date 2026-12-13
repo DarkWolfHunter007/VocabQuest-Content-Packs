@@ -34,5 +34,17 @@
     "puzzleCount": 2,
     "minAppVersion": "1.0.0",
     "sizeBytes": 4600
+  },
+  {
+    "id": "pack_everyday_1",
+    "version": 1,
+    "name": "Everyday English 1",
+    "description": "Common everyday words for talking about choices, people and plans.",
+    "category": "Everyday English",
+    "difficulty": "Easy",
+    "wordCount": 20,
+    "puzzleCount": 8,
+    "minAppVersion": "1.0.0",
+    "sizeBytes": 14892
   }
 ]

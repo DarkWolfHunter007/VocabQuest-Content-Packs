@@ -1,0 +1,592 @@
+{
+  "id": "pack_everyday_1",
+  "version": 1,
+  "name": "Everyday English 1",
+  "description": "Common everyday words for talking about choices, people and plans.",
+  "category": "Everyday English",
+  "difficulty": "Easy",
+  "isBuiltIn": false,
+  "minAppVersion": "1.0.0",
+  "words": [
+    {
+      "id": "advice",
+      "word": "ADVICE",
+      "partOfSpeech": "n.",
+      "phonetic": "/ədˈvaɪs/",
+      "definition": "An opinion someone offers about what another person should do.",
+      "exampleSentence": "My teacher gave me good advice about choosing a course.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "agree",
+      "word": "AGREE",
+      "partOfSpeech": "v.",
+      "phonetic": "/əˈɡriː/",
+      "definition": "To have the same opinion as someone else.",
+      "exampleSentence": "We all agree that the trip should start early.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "borrow",
+      "word": "BORROW",
+      "partOfSpeech": "v.",
+      "phonetic": "/ˈbɑːr.oʊ/",
+      "definition": "To take and use something that belongs to someone else, planning to give it back.",
+      "exampleSentence": "Can I borrow your pen for a minute?",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "careful",
+      "word": "CAREFUL",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈker.fəl/",
+      "definition": "Giving close attention so that you avoid mistakes or harm.",
+      "exampleSentence": "Be careful when you cross the busy road.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "choose",
+      "word": "CHOOSE",
+      "partOfSpeech": "v.",
+      "phonetic": "/tʃuːz/",
+      "definition": "To pick one thing or person from several possibilities.",
+      "exampleSentence": "You can choose any dessert on the menu.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "decide",
+      "word": "DECIDE",
+      "partOfSpeech": "v.",
+      "phonetic": "/dɪˈsaɪd/",
+      "definition": "To make up your mind about something after thinking.",
+      "exampleSentence": "She could not decide which shoes to buy.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "describe",
+      "word": "DESCRIBE",
+      "partOfSpeech": "v.",
+      "phonetic": "/dɪˈskraɪb/",
+      "definition": "To say or write what someone or something is like.",
+      "exampleSentence": "Can you describe the man you saw?",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "enough",
+      "word": "ENOUGH",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ɪˈnʌf/",
+      "definition": "As much or as many as needed.",
+      "exampleSentence": "We have enough chairs for everyone.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "explain",
+      "word": "EXPLAIN",
+      "partOfSpeech": "v.",
+      "phonetic": "/ɪkˈspleɪn/",
+      "definition": "To make something clear by giving details or reasons.",
+      "exampleSentence": "Please explain how the game works.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "famous",
+      "word": "FAMOUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈfeɪ.məs/",
+      "definition": "Known about by very many people.",
+      "exampleSentence": "The city is famous for its old bridges.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "guess",
+      "word": "GUESS",
+      "partOfSpeech": "v.",
+      "phonetic": "/ɡes/",
+      "definition": "To give an answer without knowing for sure that it is right.",
+      "exampleSentence": "Guess how many sweets are in the jar.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "honest",
+      "word": "HONEST",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈɑː.nɪst/",
+      "definition": "Telling the truth and not cheating or stealing.",
+      "exampleSentence": "Thank you for your honest answer.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "improve",
+      "word": "IMPROVE",
+      "partOfSpeech": "v.",
+      "phonetic": "/ɪmˈpruːv/",
+      "definition": "To make or become better.",
+      "exampleSentence": "Reading every day will improve your spelling.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "invite",
+      "word": "INVITE",
+      "partOfSpeech": "v.",
+      "phonetic": "/ɪnˈvaɪt/",
+      "definition": "To ask someone to come to an event or a place.",
+      "exampleSentence": "I want to invite my cousins to the party.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "mistake",
+      "word": "MISTAKE",
+      "partOfSpeech": "n.",
+      "phonetic": "/mɪˈsteɪk/",
+      "definition": "An action or opinion that is wrong.",
+      "exampleSentence": "I made a mistake in the last sum.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "polite",
+      "word": "POLITE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/pəˈlaɪt/",
+      "definition": "Behaving in a way that shows respect for other people.",
+      "exampleSentence": "It is polite to say thank you.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "promise",
+      "word": "PROMISE",
+      "partOfSpeech": "v.",
+      "phonetic": "/ˈprɑː.mɪs/",
+      "definition": "To say firmly that you will certainly do something.",
+      "exampleSentence": "I promise to call you tonight.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "quiet",
+      "word": "QUIET",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈkwaɪ.ət/",
+      "definition": "Making very little noise.",
+      "exampleSentence": "The library is a quiet place to study.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "remember",
+      "word": "REMEMBER",
+      "partOfSpeech": "v.",
+      "phonetic": "/rɪˈmem.bər/",
+      "definition": "To keep something in your mind or bring it back into your mind.",
+      "exampleSentence": "Do you remember where we parked?",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "share",
+      "word": "SHARE",
+      "partOfSpeech": "v.",
+      "phonetic": "/ʃer/",
+      "definition": "To have or use something together with other people.",
+      "exampleSentence": "The brothers share a bedroom.",
+      "difficulty": "easy",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    }
+  ],
+  "crosswordPuzzles": [
+    {
+      "levelId": "everyday1_cw_1",
+      "levelNumber": 1,
+      "title": "Making Plans",
+      "difficulty": "easy",
+      "gridWidth": 8,
+      "gridHeight": 8,
+      "targetWords": [
+        "QUIET",
+        "FAMOUS",
+        "DECIDE",
+        "REMEMBER",
+        "ADVICE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Making little noise",
+          "answer": "QUIET",
+          "startRow": 0,
+          "startCol": 6
+        },
+        {
+          "number": 2,
+          "direction": "across",
+          "clue": "Known by very many people",
+          "answer": "FAMOUS",
+          "startRow": 1,
+          "startCol": 2
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Make up your mind",
+          "answer": "DECIDE",
+          "startRow": 2,
+          "startCol": 1
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Keep in mind; not forget",
+          "answer": "REMEMBER",
+          "startRow": 3,
+          "startCol": 0
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Words of guidance from someone who knows",
+          "answer": "ADVICE",
+          "startRow": 6,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 60
+    },
+    {
+      "levelId": "everyday1_cw_2",
+      "levelNumber": 2,
+      "title": "Good Manners",
+      "difficulty": "easy",
+      "gridWidth": 9,
+      "gridHeight": 7,
+      "targetWords": [
+        "EXPLAIN",
+        "INVITE",
+        "GUESS",
+        "SHARE",
+        "DESCRIBE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "across",
+          "clue": "Make clear with reasons",
+          "answer": "EXPLAIN",
+          "startRow": 0,
+          "startCol": 2
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Ask someone to come along",
+          "answer": "INVITE",
+          "startRow": 0,
+          "startCol": 7
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Answer without knowing for sure",
+          "answer": "GUESS",
+          "startRow": 2,
+          "startCol": 2
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Use together with others",
+          "answer": "SHARE",
+          "startRow": 2,
+          "startCol": 4
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Tell what something is like",
+          "answer": "DESCRIBE",
+          "startRow": 5,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 60
+    },
+    {
+      "levelId": "everyday1_cw_3",
+      "levelNumber": 3,
+      "title": "Day to Day",
+      "difficulty": "easy",
+      "gridWidth": 8,
+      "gridHeight": 10,
+      "targetWords": [
+        "AGREE",
+        "BORROW",
+        "CAREFUL",
+        "CHOOSE",
+        "POLITE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Share the same opinion",
+          "answer": "AGREE",
+          "startRow": 0,
+          "startCol": 4
+        },
+        {
+          "number": 2,
+          "direction": "across",
+          "clue": "Take for a while and give back later",
+          "answer": "BORROW",
+          "startRow": 2,
+          "startCol": 1
+        },
+        {
+          "number": 3,
+          "direction": "across",
+          "clue": "Paying attention to avoid danger",
+          "answer": "CAREFUL",
+          "startRow": 4,
+          "startCol": 1
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Pick from several options",
+          "answer": "CHOOSE",
+          "startRow": 4,
+          "startCol": 1
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Having good manners",
+          "answer": "POLITE",
+          "startRow": 7,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 60
+    },
+    {
+      "levelId": "everyday1_cw_4",
+      "levelNumber": 4,
+      "title": "Thinking It Over",
+      "difficulty": "easy",
+      "gridWidth": 8,
+      "gridHeight": 10,
+      "targetWords": [
+        "IMPROVE",
+        "PROMISE",
+        "ENOUGH",
+        "MISTAKE",
+        "HONEST"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "across",
+          "clue": "Make better",
+          "answer": "IMPROVE",
+          "startRow": 0,
+          "startCol": 1
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Give your word",
+          "answer": "PROMISE",
+          "startRow": 0,
+          "startCol": 3
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "As much as you need",
+          "answer": "ENOUGH",
+          "startRow": 0,
+          "startCol": 7
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Something done wrongly",
+          "answer": "MISTAKE",
+          "startRow": 3,
+          "startCol": 5
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Truthful and fair",
+          "answer": "HONEST",
+          "startRow": 6,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 60
+    }
+  ],
+  "wordSearchPuzzles": [
+    {
+      "levelId": "everyday1_ws_1",
+      "levelNumber": 1,
+      "title": "Making Plans",
+      "difficulty": "easy",
+      "gridSize": 10,
+      "wordsToFind": [
+        "QUIET",
+        "FAMOUS",
+        "DECIDE",
+        "REMEMBER",
+        "ADVICE"
+      ],
+      "targetSecondsGoal": 75,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday1_ws_2",
+      "levelNumber": 2,
+      "title": "Good Manners",
+      "difficulty": "easy",
+      "gridSize": 10,
+      "wordsToFind": [
+        "EXPLAIN",
+        "INVITE",
+        "GUESS",
+        "SHARE",
+        "DESCRIBE"
+      ],
+      "targetSecondsGoal": 75,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday1_ws_3",
+      "levelNumber": 3,
+      "title": "Day to Day",
+      "difficulty": "easy",
+      "gridSize": 10,
+      "wordsToFind": [
+        "AGREE",
+        "BORROW",
+        "CAREFUL",
+        "CHOOSE",
+        "POLITE"
+      ],
+      "targetSecondsGoal": 75,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday1_ws_4",
+      "levelNumber": 4,
+      "title": "Thinking It Over",
+      "difficulty": "easy",
+      "gridSize": 10,
+      "wordsToFind": [
+        "IMPROVE",
+        "PROMISE",
+        "ENOUGH",
+        "MISTAKE",
+        "HONEST"
+      ],
+      "targetSecondsGoal": 75,
+      "requiredCrosswordStars": 0
+    }
+  ]
+}
