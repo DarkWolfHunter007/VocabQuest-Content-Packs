@@ -1,0 +1,592 @@
+{
+  "id": "pack_everyday_2",
+  "version": 1,
+  "name": "Everyday English 2",
+  "description": "Frequent words for study, work and opinions that every fluent speaker uses.",
+  "category": "Everyday English",
+  "difficulty": "Medium",
+  "isBuiltIn": false,
+  "minAppVersion": "1.0.0",
+  "words": [
+    {
+      "id": "achieve",
+      "word": "ACHIEVE",
+      "partOfSpeech": "v.",
+      "phonetic": "/əˈtʃiːv/",
+      "definition": "To succeed in doing something good, usually after a lot of effort.",
+      "exampleSentence": "She worked hard to achieve her goals.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "adapt",
+      "word": "ADAPT",
+      "partOfSpeech": "v.",
+      "phonetic": "/əˈdæpt/",
+      "definition": "To change your behavior or ideas to suit a new situation.",
+      "exampleSentence": "It took us a month to adapt to the new city.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "approach",
+      "word": "APPROACH",
+      "partOfSpeech": "n.",
+      "phonetic": "/əˈproʊtʃ/",
+      "definition": "A way of dealing with something or someone.",
+      "exampleSentence": "We need a fresh approach to this problem.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "assume",
+      "word": "ASSUME",
+      "partOfSpeech": "v.",
+      "phonetic": "/əˈsuːm/",
+      "definition": "To accept that something is true without proof.",
+      "exampleSentence": "I assume you have already eaten.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "aware",
+      "word": "AWARE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/əˈwer/",
+      "definition": "Knowing that something exists or is happening.",
+      "exampleSentence": "Were you aware of the change in the timetable?",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "benefit",
+      "word": "BENEFIT",
+      "partOfSpeech": "n.",
+      "phonetic": "/ˈben.ɪ.fɪt/",
+      "definition": "A helpful or good effect, or an advantage.",
+      "exampleSentence": "Regular exercise has many health benefits.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "consider",
+      "word": "CONSIDER",
+      "partOfSpeech": "v.",
+      "phonetic": "/kənˈsɪd.ər/",
+      "definition": "To think carefully about something before deciding.",
+      "exampleSentence": "Please consider my offer before Friday.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "convince",
+      "word": "CONVINCE",
+      "partOfSpeech": "v.",
+      "phonetic": "/kənˈvɪns/",
+      "definition": "To make someone believe that something is true.",
+      "exampleSentence": "He tried to convince me that the plan would work.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "efficient",
+      "word": "EFFICIENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ɪˈfɪʃ.ənt/",
+      "definition": "Working well without wasting time, money or energy.",
+      "exampleSentence": "The new bus route is far more efficient.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "essential",
+      "word": "ESSENTIAL",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ɪˈsen.ʃəl/",
+      "definition": "Completely necessary; extremely important.",
+      "exampleSentence": "Water is essential for life.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "establish",
+      "word": "ESTABLISH",
+      "partOfSpeech": "v.",
+      "phonetic": "/ɪˈstæb.lɪʃ/",
+      "definition": "To start or create something that will last a long time.",
+      "exampleSentence": "The school was established in 1950.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "evidence",
+      "word": "EVIDENCE",
+      "partOfSpeech": "n.",
+      "phonetic": "/ˈev.ɪ.dəns/",
+      "definition": "Facts or signs that show something is true.",
+      "exampleSentence": "There is no evidence that he was there.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "frequent",
+      "word": "FREQUENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈfriː.kwənt/",
+      "definition": "Happening often.",
+      "exampleSentence": "She is a frequent visitor to the museum.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "generous",
+      "word": "GENEROUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈdʒen.ər.əs/",
+      "definition": "Willing to give money, help or time freely.",
+      "exampleSentence": "It was generous of you to pay for lunch.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "maintain",
+      "word": "MAINTAIN",
+      "partOfSpeech": "v.",
+      "phonetic": "/meɪnˈteɪn/",
+      "definition": "To keep something in the same state or in good condition.",
+      "exampleSentence": "It is hard to maintain an old house.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "obvious",
+      "word": "OBVIOUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈɑːb.vi.əs/",
+      "definition": "Easy to see or understand.",
+      "exampleSentence": "The answer seemed obvious once she explained it.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "opinion",
+      "word": "OPINION",
+      "partOfSpeech": "n.",
+      "phonetic": "/əˈpɪn.jən/",
+      "definition": "A thought or belief about something.",
+      "exampleSentence": "In my opinion, the film was too long.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "prefer",
+      "word": "PREFER",
+      "partOfSpeech": "v.",
+      "phonetic": "/prɪˈfɜr/",
+      "definition": "To like one thing more than another.",
+      "exampleSentence": "I prefer tea to coffee.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "require",
+      "word": "REQUIRE",
+      "partOfSpeech": "v.",
+      "phonetic": "/rɪˈkwaɪər/",
+      "definition": "To need something, or to make it necessary.",
+      "exampleSentence": "The job will require some travel.",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "suggest",
+      "word": "SUGGEST",
+      "partOfSpeech": "v.",
+      "phonetic": "/səˈdʒest/",
+      "definition": "To put forward an idea or plan for others to think about.",
+      "exampleSentence": "Can you suggest a good place to eat?",
+      "difficulty": "medium",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    }
+  ],
+  "crosswordPuzzles": [
+    {
+      "levelId": "everyday2_cw_1",
+      "levelNumber": 1,
+      "title": "Getting Things Done",
+      "difficulty": "medium",
+      "gridWidth": 8,
+      "gridHeight": 12,
+      "targetWords": [
+        "SUGGEST",
+        "OPINION",
+        "CONSIDER",
+        "MAINTAIN",
+        "ADAPT"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Put forward an idea",
+          "answer": "SUGGEST",
+          "startRow": 0,
+          "startCol": 4
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "What you think about something",
+          "answer": "OPINION",
+          "startRow": 4,
+          "startCol": 2
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Think about carefully",
+          "answer": "CONSIDER",
+          "startRow": 4,
+          "startCol": 7
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Keep in good condition",
+          "answer": "MAINTAIN",
+          "startRow": 6,
+          "startCol": 0
+        },
+        {
+          "number": 5,
+          "direction": "down",
+          "clue": "Adjust to new conditions",
+          "answer": "ADAPT",
+          "startRow": 6,
+          "startCol": 5
+        }
+      ],
+      "targetSecondsGoal": 75
+    },
+    {
+      "levelId": "everyday2_cw_2",
+      "levelNumber": 2,
+      "title": "Weighing Options",
+      "difficulty": "medium",
+      "gridWidth": 10,
+      "gridHeight": 7,
+      "targetWords": [
+        "APPROACH",
+        "ACHIEVE",
+        "ASSUME",
+        "AWARE",
+        "EVIDENCE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "across",
+          "clue": "A way of tackling a problem",
+          "answer": "APPROACH",
+          "startRow": 0,
+          "startCol": 2
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Reach a goal through effort",
+          "answer": "ACHIEVE",
+          "startRow": 0,
+          "startCol": 7
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Take as true without proof",
+          "answer": "ASSUME",
+          "startRow": 1,
+          "startCol": 0
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Knowing what is going on",
+          "answer": "AWARE",
+          "startRow": 2,
+          "startCol": 4
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Facts that prove something",
+          "answer": "EVIDENCE",
+          "startRow": 6,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 75
+    },
+    {
+      "levelId": "everyday2_cw_3",
+      "levelNumber": 3,
+      "title": "At Work",
+      "difficulty": "medium",
+      "gridWidth": 9,
+      "gridHeight": 10,
+      "targetWords": [
+        "PREFER",
+        "OBVIOUS",
+        "BENEFIT",
+        "ESTABLISH",
+        "EFFICIENT"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Like one thing better",
+          "answer": "PREFER",
+          "startRow": 0,
+          "startCol": 1
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Easy to see or understand",
+          "answer": "OBVIOUS",
+          "startRow": 0,
+          "startCol": 3
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "An advantage or helpful result",
+          "answer": "BENEFIT",
+          "startRow": 0,
+          "startCol": 6
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Set up to last",
+          "answer": "ESTABLISH",
+          "startRow": 1,
+          "startCol": 8
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Working well with no waste",
+          "answer": "EFFICIENT",
+          "startRow": 3,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 75
+    },
+    {
+      "levelId": "everyday2_cw_4",
+      "levelNumber": 4,
+      "title": "Making a Case",
+      "difficulty": "medium",
+      "gridWidth": 10,
+      "gridHeight": 11,
+      "targetWords": [
+        "REQUIRE",
+        "GENEROUS",
+        "ESSENTIAL",
+        "FREQUENT",
+        "CONVINCE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Need or make necessary",
+          "answer": "REQUIRE",
+          "startRow": 0,
+          "startCol": 0
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Happy to give freely",
+          "answer": "GENEROUS",
+          "startRow": 0,
+          "startCol": 3
+        },
+        {
+          "number": 3,
+          "direction": "across",
+          "clue": "Absolutely necessary",
+          "answer": "ESSENTIAL",
+          "startRow": 1,
+          "startCol": 0
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Happening often",
+          "answer": "FREQUENT",
+          "startRow": 3,
+          "startCol": 9
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Persuade someone it is true",
+          "answer": "CONVINCE",
+          "startRow": 5,
+          "startCol": 2
+        }
+      ],
+      "targetSecondsGoal": 75
+    }
+  ],
+  "wordSearchPuzzles": [
+    {
+      "levelId": "everyday2_ws_1",
+      "levelNumber": 1,
+      "title": "Getting Things Done",
+      "difficulty": "medium",
+      "gridSize": 10,
+      "wordsToFind": [
+        "SUGGEST",
+        "OPINION",
+        "CONSIDER",
+        "MAINTAIN",
+        "ADAPT"
+      ],
+      "targetSecondsGoal": 90,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday2_ws_2",
+      "levelNumber": 2,
+      "title": "Weighing Options",
+      "difficulty": "medium",
+      "gridSize": 10,
+      "wordsToFind": [
+        "APPROACH",
+        "ACHIEVE",
+        "ASSUME",
+        "AWARE",
+        "EVIDENCE"
+      ],
+      "targetSecondsGoal": 90,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday2_ws_3",
+      "levelNumber": 3,
+      "title": "At Work",
+      "difficulty": "medium",
+      "gridSize": 10,
+      "wordsToFind": [
+        "PREFER",
+        "OBVIOUS",
+        "BENEFIT",
+        "ESTABLISH",
+        "EFFICIENT"
+      ],
+      "targetSecondsGoal": 90,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday2_ws_4",
+      "levelNumber": 4,
+      "title": "Making a Case",
+      "difficulty": "medium",
+      "gridSize": 10,
+      "wordsToFind": [
+        "REQUIRE",
+        "GENEROUS",
+        "ESSENTIAL",
+        "FREQUENT",
+        "CONVINCE"
+      ],
+      "targetSecondsGoal": 90,
+      "requiredCrosswordStars": 0
+    }
+  ]
+}

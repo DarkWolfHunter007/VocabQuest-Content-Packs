@@ -46,5 +46,17 @@
     "puzzleCount": 8,
     "minAppVersion": "1.0.0",
     "sizeBytes": 14892
+  },
+  {
+    "id": "pack_everyday_2",
+    "version": 1,
+    "name": "Everyday English 2",
+    "description": "Frequent words for study, work and opinions that every fluent speaker uses.",
+    "category": "Everyday English",
+    "difficulty": "Medium",
+    "wordCount": 20,
+    "puzzleCount": 8,
+    "minAppVersion": "1.0.0",
+    "sizeBytes": 15065
   }
 ]
