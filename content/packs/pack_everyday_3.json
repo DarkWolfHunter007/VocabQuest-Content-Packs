@@ -1,0 +1,592 @@
+{
+  "id": "pack_everyday_3",
+  "version": 1,
+  "name": "Everyday English 3",
+  "description": "Advanced but widely used words heard in news, books and meetings.",
+  "category": "Everyday English",
+  "difficulty": "Hard",
+  "isBuiltIn": false,
+  "minAppVersion": "1.0.0",
+  "words": [
+    {
+      "id": "ambiguous",
+      "word": "AMBIGUOUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/æmˈbɪɡ.ju.əs/",
+      "definition": "Having more than one possible meaning, so it is not clear.",
+      "exampleSentence": "The ending of the story is deliberately ambiguous.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "anticipate",
+      "word": "ANTICIPATE",
+      "partOfSpeech": "v.",
+      "phonetic": "/ænˈtɪs.ɪ.peɪt/",
+      "definition": "To expect something and prepare for it before it happens.",
+      "exampleSentence": "We anticipate a large crowd on Saturday.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "coherent",
+      "word": "COHERENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/koʊˈhɪr.ənt/",
+      "definition": "Clear and logical, with parts that fit together well.",
+      "exampleSentence": "She gave a coherent account of the evening.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "constraint",
+      "word": "CONSTRAINT",
+      "partOfSpeech": "n.",
+      "phonetic": "/kənˈstreɪnt/",
+      "definition": "Something that limits what you can do.",
+      "exampleSentence": "Time is the main constraint on the project.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "deduce",
+      "word": "DEDUCE",
+      "partOfSpeech": "v.",
+      "phonetic": "/dɪˈduːs/",
+      "definition": "To reach an answer by thinking about the facts you know.",
+      "exampleSentence": "From the muddy boots, she deduced he had been outside.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "verb"
+      ]
+    },
+    {
+      "id": "diligent",
+      "word": "DILIGENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈdɪl.ɪ.dʒənt/",
+      "definition": "Careful and using a lot of effort in your work.",
+      "exampleSentence": "A diligent student checks every answer.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "elaborate",
+      "word": "ELABORATE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ɪˈlæb.ər.ət/",
+      "definition": "Having many carefully arranged parts or details.",
+      "exampleSentence": "They made elaborate plans for the wedding.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "eloquent",
+      "word": "ELOQUENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈel.ə.kwənt/",
+      "definition": "Able to express ideas clearly and well, especially in speech.",
+      "exampleSentence": "He made an eloquent speech at the ceremony.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "feasible",
+      "word": "FEASIBLE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈfiː.zə.bəl/",
+      "definition": "Possible to do or achieve.",
+      "exampleSentence": "Is it feasible to finish by Monday?",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "inevitable",
+      "word": "INEVITABLE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ɪˈnev.ɪ.tə.bəl/",
+      "definition": "Certain to happen and impossible to avoid.",
+      "exampleSentence": "With so little rain, a water shortage seemed inevitable.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "meticulous",
+      "word": "METICULOUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/məˈtɪk.jə.ləs/",
+      "definition": "Very careful about every detail.",
+      "exampleSentence": "He keeps meticulous records of his spending.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "pragmatic",
+      "word": "PRAGMATIC",
+      "partOfSpeech": "adj.",
+      "phonetic": "/præɡˈmæt.ɪk/",
+      "definition": "Dealing with problems in a sensible, practical way.",
+      "exampleSentence": "We need a pragmatic solution, not a perfect one.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "prevalent",
+      "word": "PREVALENT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈprev.əl.ənt/",
+      "definition": "Existing very commonly at a particular time or place.",
+      "exampleSentence": "Colds are most prevalent in winter.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "reluctant",
+      "word": "RELUCTANT",
+      "partOfSpeech": "adj.",
+      "phonetic": "/rɪˈlʌk.tənt/",
+      "definition": "Not willing to do something.",
+      "exampleSentence": "She was reluctant to leave the party early.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "scrutiny",
+      "word": "SCRUTINY",
+      "partOfSpeech": "n.",
+      "phonetic": "/ˈskruː.tɪ.ni/",
+      "definition": "Careful and detailed examination.",
+      "exampleSentence": "The plan came under close scrutiny from the council.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "noun"
+      ]
+    },
+    {
+      "id": "substantial",
+      "word": "SUBSTANTIAL",
+      "partOfSpeech": "adj.",
+      "phonetic": "/səbˈstæn.ʃəl/",
+      "definition": "Large in size, value or importance.",
+      "exampleSentence": "They made a substantial donation to the hospital.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "tedious",
+      "word": "TEDIOUS",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈtiː.di.əs/",
+      "definition": "Boring because it continues for too long.",
+      "exampleSentence": "Copying the list by hand was tedious work.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "versatile",
+      "word": "VERSATILE",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈvɜr.sə.təl/",
+      "definition": "Able to do many different things or be used in many ways.",
+      "exampleSentence": "A versatile player can play in any position.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "vivid",
+      "word": "VIVID",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈvɪv.ɪd/",
+      "definition": "Very bright, or producing very clear pictures in the mind.",
+      "exampleSentence": "She has vivid memories of her first day at school.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    },
+    {
+      "id": "candid",
+      "word": "CANDID",
+      "partOfSpeech": "adj.",
+      "phonetic": "/ˈkæn.dɪd/",
+      "definition": "Honest and direct, even when the truth is unwelcome.",
+      "exampleSentence": "Thank you for your candid feedback.",
+      "difficulty": "hard",
+      "category": "Everyday English",
+      "tags": [
+        "everyday",
+        "adjective"
+      ]
+    }
+  ],
+  "crosswordPuzzles": [
+    {
+      "levelId": "everyday3_cw_1",
+      "levelNumber": 1,
+      "title": "Fine Distinctions",
+      "difficulty": "hard",
+      "gridWidth": 11,
+      "gridHeight": 10,
+      "targetWords": [
+        "VIVID",
+        "PRAGMATIC",
+        "ELOQUENT",
+        "SUBSTANTIAL",
+        "VERSATILE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Bright and clear",
+          "answer": "VIVID",
+          "startRow": 0,
+          "startCol": 8
+        },
+        {
+          "number": 2,
+          "direction": "across",
+          "clue": "Practical and sensible",
+          "answer": "PRAGMATIC",
+          "startRow": 1,
+          "startCol": 1
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Fluent and persuasive in speech",
+          "answer": "ELOQUENT",
+          "startRow": 2,
+          "startCol": 10
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Large in amount or importance",
+          "answer": "SUBSTANTIAL",
+          "startRow": 3,
+          "startCol": 0
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Useful in many ways",
+          "answer": "VERSATILE",
+          "startRow": 7,
+          "startCol": 2
+        }
+      ],
+      "targetSecondsGoal": 90
+    },
+    {
+      "levelId": "everyday3_cw_2",
+      "levelNumber": 2,
+      "title": "In the Meeting",
+      "difficulty": "hard",
+      "gridWidth": 11,
+      "gridHeight": 12,
+      "targetWords": [
+        "ELABORATE",
+        "AMBIGUOUS",
+        "CANDID",
+        "SCRUTINY",
+        "CONSTRAINT"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "across",
+          "clue": "Detailed and complicated",
+          "answer": "ELABORATE",
+          "startRow": 0,
+          "startCol": 0
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Open to more than one meaning",
+          "answer": "AMBIGUOUS",
+          "startRow": 0,
+          "startCol": 2
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Frank and direct",
+          "answer": "CANDID",
+          "startRow": 6,
+          "startCol": 8
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Close examination",
+          "answer": "SCRUTINY",
+          "startRow": 8,
+          "startCol": 2
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "A limit or restriction",
+          "answer": "CONSTRAINT",
+          "startRow": 10,
+          "startCol": 1
+        }
+      ],
+      "targetSecondsGoal": 90
+    },
+    {
+      "levelId": "everyday3_cw_3",
+      "levelNumber": 3,
+      "title": "Reading Between the Lines",
+      "difficulty": "hard",
+      "gridWidth": 10,
+      "gridHeight": 10,
+      "targetWords": [
+        "TEDIOUS",
+        "DILIGENT",
+        "FEASIBLE",
+        "RELUCTANT",
+        "INEVITABLE"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Long and boring",
+          "answer": "TEDIOUS",
+          "startRow": 0,
+          "startCol": 0
+        },
+        {
+          "number": 2,
+          "direction": "down",
+          "clue": "Hard-working and careful",
+          "answer": "DILIGENT",
+          "startRow": 0,
+          "startCol": 4
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Possible and practical",
+          "answer": "FEASIBLE",
+          "startRow": 1,
+          "startCol": 6
+        },
+        {
+          "number": 4,
+          "direction": "down",
+          "clue": "Unwilling; hesitant",
+          "answer": "RELUCTANT",
+          "startRow": 1,
+          "startCol": 8
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Certain to happen",
+          "answer": "INEVITABLE",
+          "startRow": 3,
+          "startCol": 0
+        }
+      ],
+      "targetSecondsGoal": 90
+    },
+    {
+      "levelId": "everyday3_cw_4",
+      "levelNumber": 4,
+      "title": "Hard Work Pays",
+      "difficulty": "hard",
+      "gridWidth": 13,
+      "gridHeight": 11,
+      "targetWords": [
+        "DEDUCE",
+        "COHERENT",
+        "PREVALENT",
+        "ANTICIPATE",
+        "METICULOUS"
+      ],
+      "clues": [
+        {
+          "number": 1,
+          "direction": "down",
+          "clue": "Work out from the facts",
+          "answer": "DEDUCE",
+          "startRow": 0,
+          "startCol": 4
+        },
+        {
+          "number": 2,
+          "direction": "across",
+          "clue": "Logical and clearly connected",
+          "answer": "COHERENT",
+          "startRow": 1,
+          "startCol": 1
+        },
+        {
+          "number": 3,
+          "direction": "down",
+          "clue": "Widespread; common",
+          "answer": "PREVALENT",
+          "startRow": 2,
+          "startCol": 9
+        },
+        {
+          "number": 4,
+          "direction": "across",
+          "clue": "Expect and prepare for",
+          "answer": "ANTICIPATE",
+          "startRow": 4,
+          "startCol": 0
+        },
+        {
+          "number": 5,
+          "direction": "across",
+          "clue": "Extremely careful with detail",
+          "answer": "METICULOUS",
+          "startRow": 7,
+          "startCol": 3
+        }
+      ],
+      "targetSecondsGoal": 90
+    }
+  ],
+  "wordSearchPuzzles": [
+    {
+      "levelId": "everyday3_ws_1",
+      "levelNumber": 1,
+      "title": "Fine Distinctions",
+      "difficulty": "hard",
+      "gridSize": 12,
+      "wordsToFind": [
+        "VIVID",
+        "PRAGMATIC",
+        "ELOQUENT",
+        "SUBSTANTIAL",
+        "VERSATILE"
+      ],
+      "targetSecondsGoal": 105,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday3_ws_2",
+      "levelNumber": 2,
+      "title": "In the Meeting",
+      "difficulty": "hard",
+      "gridSize": 11,
+      "wordsToFind": [
+        "ELABORATE",
+        "AMBIGUOUS",
+        "CANDID",
+        "SCRUTINY",
+        "CONSTRAINT"
+      ],
+      "targetSecondsGoal": 105,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday3_ws_3",
+      "levelNumber": 3,
+      "title": "Reading Between the Lines",
+      "difficulty": "hard",
+      "gridSize": 11,
+      "wordsToFind": [
+        "TEDIOUS",
+        "DILIGENT",
+        "FEASIBLE",
+        "RELUCTANT",
+        "INEVITABLE"
+      ],
+      "targetSecondsGoal": 105,
+      "requiredCrosswordStars": 0
+    },
+    {
+      "levelId": "everyday3_ws_4",
+      "levelNumber": 4,
+      "title": "Hard Work Pays",
+      "difficulty": "hard",
+      "gridSize": 11,
+      "wordsToFind": [
+        "DEDUCE",
+        "COHERENT",
+        "PREVALENT",
+        "ANTICIPATE",
+        "METICULOUS"
+      ],
+      "targetSecondsGoal": 105,
+      "requiredCrosswordStars": 0
+    }
+  ]
+}
