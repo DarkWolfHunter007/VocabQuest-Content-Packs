@@ -1,0 +1,2 @@
+# Keep byte counts stable when authoring packs on Windows.
+*.json text eol=lf
